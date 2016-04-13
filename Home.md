@@ -1,0 +1,1 @@
+[RencontreMobile.net](http://rencontremobile.net/) est un projet de site internet qui permettrai de rassembler toutes les applications de rencontre et qui veut permettre aussi aux utilisateurs de pouvoir noter les applications. 
